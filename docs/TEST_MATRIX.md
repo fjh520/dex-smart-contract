@@ -57,3 +57,4 @@
 - [ ] **T053** 后续加流动性铸造量为 0 时回退 "DEX: insufficient liquidity minted"。
 - [ ] **T054** 后续加流动性不会减少既有 LP 的价值。
 - [ ] **T055** addLiquidity 使用 transferFrom 从 msg.sender 收取两种代币。
+- [ ] **T056** addLiquidity 在 transferFrom 失败时整体回退，不更新储备。
