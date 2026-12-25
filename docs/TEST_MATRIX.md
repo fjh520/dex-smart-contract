@@ -15,3 +15,4 @@
 - [ ] **T011** MINIMUM_LIQUIDITY 等于 1000。
 - [ ] **T012** 仅 DEX 可调用 LPToken.mint，其他地址调用会回退。
 - [ ] **T013** 仅 DEX 可调用 LPToken.burn，其他地址调用会回退。
+- [ ] **T014** 只有 owner 可以调用 emergencyWithdraw。
