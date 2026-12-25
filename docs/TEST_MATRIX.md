@@ -92,3 +92,4 @@
 - [ ] **T088** swapBForExactA 在 amountOut = 0 时回退。
 - [ ] **T089** swapAForExactB 更新储备为 (reserveA + amountIn, reserveB - amountOut)。
 - [ ] **T090** swapBForExactA 更新储备为 (reserveA - amountOut, reserveB + amountIn)。
+- [ ] **T091** 精确输出交换后用户的代币差额与 amountOut / amountIn 一致。
