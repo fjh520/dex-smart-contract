@@ -82,3 +82,4 @@
 - [ ] **T078** swapAForB 将 reserveA 增加 amountIn、reserveB 减少 amountOut。
 - [ ] **T079** swapBForA 将 reserveB 增加 amountIn、reserveA 减少 amountOut。
 - [ ] **T080** swapAForB 发出 Swap(trader, tokenA, amountIn, tokenB, amountOut)。
+- [ ] **T081** swapBForA 发出 Swap(trader, tokenB, amountIn, tokenA, amountOut)。
