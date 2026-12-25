@@ -44,3 +44,4 @@
 - [ ] **T040** addLiquidity 拒绝 to = address(0)。
 - [ ] **T041** addLiquidity 拒绝 amountADesired = 0 或 amountBDesired = 0。
 - [ ] **T042** 初始加流动性时 liquidity = sqrt(amountA*amountB) - MINIMUM_LIQUIDITY。
+- [ ] **T043** 初始加流动性时向 address(0) 铸造 1000 枚锁定 LP。
