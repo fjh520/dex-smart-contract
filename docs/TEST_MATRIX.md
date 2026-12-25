@@ -42,3 +42,4 @@
 - [ ] **T038** quoteB 后以 quoteA 反算，因取整结果不大于原值。
 - [ ] **T039** 储备变化后 quoteA/quoteB 反映新的比例。
 - [ ] **T040** addLiquidity 拒绝 to = address(0)。
+- [ ] **T041** addLiquidity 拒绝 amountADesired = 0 或 amountBDesired = 0。
