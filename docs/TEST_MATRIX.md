@@ -50,3 +50,4 @@
 - [ ] **T046** 初始加流动性发出 LiquidityAdded(provider, amountA, amountB, liquidity)。
 - [ ] **T047** 首次提供流动性后接收者获得正确的 LP 余额。
 - [ ] **T048** 后续加流动性按当前储备比例计算 amountB（amountADesired 受限分支）。
+- [ ] **T049** 后续加流动性当 amountBOptimal 超过 desired 时改用 quoteA 的 B 分支。
