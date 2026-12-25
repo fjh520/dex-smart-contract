@@ -17,3 +17,4 @@
 - [ ] **T013** 仅 DEX 可调用 LPToken.burn，其他地址调用会回退。
 - [ ] **T014** 只有 owner 可以调用 emergencyWithdraw。
 - [ ] **T015** getAmountOut 拒绝 amountIn = 0。
+- [ ] **T016** getAmountOut 拒绝 reserveIn = 0。
