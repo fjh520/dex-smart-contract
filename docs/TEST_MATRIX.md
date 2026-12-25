@@ -24,3 +24,4 @@
 - [ ] **T020** getAmountOut 对同一池更大的 amountIn 不减少输出。
 - [ ] **T021** getAmountOut 的输出恒小于 reserveOut。
 - [ ] **T022** getAmountOut 是 pure 函数，不修改状态。
+- [ ] **T023** 1:1 储备池、amountIn=1000 时手续费让输出略少于不含费公式。
