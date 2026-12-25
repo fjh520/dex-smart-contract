@@ -20,3 +20,4 @@
 - [ ] **T016** getAmountOut 拒绝 reserveIn = 0。
 - [ ] **T017** getAmountOut 拒绝 reserveOut = 0。
 - [ ] **T018** 1:1 储备、amountIn=1 时输出为 0（扣除手续费后向下取整）。
+- [ ] **T019** 输入 1000、储备 1e18/1e18 时 getAmountOut 与恒定乘积公式一致。
