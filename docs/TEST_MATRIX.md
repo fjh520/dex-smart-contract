@@ -32,3 +32,4 @@
 - [ ] **T028** getAmountIn 在 amountOut == reserveOut 时回退。
 - [ ] **T029** getAmountIn 在 amountOut > reserveOut 时回退。
 - [ ] **T030** getAmountIn 的返回值向上取整（含 +1）。
+- [ ] **T031** 对同一输出，getAmountIn 给出的输入再 swap 后至少能拿到该输出。
