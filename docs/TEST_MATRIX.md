@@ -79,3 +79,4 @@
 - [ ] **T075** swapBForA 在 amountOut < amountOutMin 时回退。
 - [ ] **T076** swapAForB 按 getAmountOut 的结果转出 tokenB。
 - [ ] **T077** swapBForA 按 getAmountOut 的结果转出 tokenA。
+- [ ] **T078** swapAForB 将 reserveA 增加 amountIn、reserveB 减少 amountOut。
