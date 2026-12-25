@@ -48,3 +48,4 @@
 - [ ] **T044** 初始流动性过小（sqrt <= 1000）时回退 "DEX: insufficient initial liquidity"。
 - [ ] **T045** 初始加流动性后 reserveA/reserveB 等于实际转入量。
 - [ ] **T046** 初始加流动性发出 LiquidityAdded(provider, amountA, amountB, liquidity)。
+- [ ] **T047** 首次提供流动性后接收者获得正确的 LP 余额。
