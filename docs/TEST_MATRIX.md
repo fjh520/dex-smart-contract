@@ -69,3 +69,4 @@
 - [ ] **T065** removeLiquidity 发出 LiquidityRemoved(provider, amountA, amountB, liquidity)。
 - [ ] **T066** removeLiquidity 在 LP 余额不足时回退。
 - [ ] **T067** removeLiquidity 后接收地址收到两种 token。
+- [ ] **T068** removeLiquidity 的取整向下，不会支付超过比例的数量。
