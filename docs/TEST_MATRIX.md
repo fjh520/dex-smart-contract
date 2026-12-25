@@ -5,3 +5,4 @@
 - [ ] **T001** 构造函数在 tokenA 为零地址时回退并返回 "DEX: zero address"。
 - [ ] **T002** 构造函数在 tokenB 为零地址时回退并返回 "DEX: zero address"。
 - [ ] **T003** 构造函数在 tokenA == tokenB 时回退并返回 "DEX: identical tokens"。
+- [ ] **T004** 成功部署后 tokenA 指向正确地址。
