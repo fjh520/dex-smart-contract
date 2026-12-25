@@ -49,3 +49,4 @@
 - [ ] **T045** 初始加流动性后 reserveA/reserveB 等于实际转入量。
 - [ ] **T046** 初始加流动性发出 LiquidityAdded(provider, amountA, amountB, liquidity)。
 - [ ] **T047** 首次提供流动性后接收者获得正确的 LP 余额。
+- [ ] **T048** 后续加流动性按当前储备比例计算 amountB（amountADesired 受限分支）。
