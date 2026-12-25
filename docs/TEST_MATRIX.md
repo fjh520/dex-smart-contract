@@ -31,3 +31,4 @@
 - [ ] **T027** getAmountIn 拒绝 reserveOut = 0。
 - [ ] **T028** getAmountIn 在 amountOut == reserveOut 时回退。
 - [ ] **T029** getAmountIn 在 amountOut > reserveOut 时回退。
+- [ ] **T030** getAmountIn 的返回值向上取整（含 +1）。
