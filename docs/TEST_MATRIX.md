@@ -99,3 +99,4 @@
 - [ ] **T095** removeLiquidity 中恶意代币回调尝试重入时会被 nonReentrant 拦截。
 - [ ] **T096** emergencyWithdraw 仅 owner 可提取参数 token 的全部余额。
 - [ ] **T097** emergencyWithdraw 将余额转到指定 to 地址。
+- [ ] **T098** emergencyWithdraw 不影响其他 token 的余额。
