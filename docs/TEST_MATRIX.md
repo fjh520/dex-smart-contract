@@ -19,3 +19,4 @@
 - [ ] **T015** getAmountOut 拒绝 amountIn = 0。
 - [ ] **T016** getAmountOut 拒绝 reserveIn = 0。
 - [ ] **T017** getAmountOut 拒绝 reserveOut = 0。
+- [ ] **T018** 1:1 储备、amountIn=1 时输出为 0（扣除手续费后向下取整）。
