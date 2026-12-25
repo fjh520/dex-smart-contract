@@ -91,3 +91,4 @@
 - [ ] **T087** swapAForExactB 在 amountOut = 0 时回退。
 - [ ] **T088** swapBForExactA 在 amountOut = 0 时回退。
 - [ ] **T089** swapAForExactB 更新储备为 (reserveA + amountIn, reserveB - amountOut)。
+- [ ] **T090** swapBForExactA 更新储备为 (reserveA - amountOut, reserveB + amountIn)。
