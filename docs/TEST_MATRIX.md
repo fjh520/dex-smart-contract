@@ -7,3 +7,4 @@
 - [ ] **T003** 构造函数在 tokenA == tokenB 时回退并返回 "DEX: identical tokens"。
 - [ ] **T004** 成功部署后 tokenA 指向正确地址。
 - [ ] **T005** 成功部署后 tokenB 指向正确地址。
+- [ ] **T006** 新部署实例的 reserveA 与 reserveB 都为 0。
