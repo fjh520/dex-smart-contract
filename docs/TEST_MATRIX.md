@@ -64,3 +64,4 @@
 - [ ] **T060** removeLiquidity 按 liquidity/totalSupply 的比例返回两种代币。
 - [ ] **T061** removeLiquidity 在 amountA < amountAMin 时回退。
 - [ ] **T062** removeLiquidity 在 amountB < amountBMin 时回退。
+- [ ] **T063** removeLiquidity 销毁 msg.sender 的 LP 余额。
