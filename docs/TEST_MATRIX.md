@@ -60,3 +60,4 @@
 - [ ] **T056** addLiquidity 在 transferFrom 失败时整体回退，不更新储备。
 - [ ] **T057** 重复 addLiquidity 会发出 ReservesUpdated 事件。
 - [ ] **T058** removeLiquidity 拒绝 to = address(0)。
+- [ ] **T059** removeLiquidity 拒绝 liquidity = 0。
