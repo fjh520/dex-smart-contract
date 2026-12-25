@@ -68,3 +68,4 @@
 - [ ] **T064** removeLiquidity 将储备更新为削减后的数值。
 - [ ] **T065** removeLiquidity 发出 LiquidityRemoved(provider, amountA, amountB, liquidity)。
 - [ ] **T066** removeLiquidity 在 LP 余额不足时回退。
+- [ ] **T067** removeLiquidity 后接收地址收到两种 token。
