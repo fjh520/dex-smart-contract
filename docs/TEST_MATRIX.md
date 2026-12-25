@@ -28,3 +28,4 @@
 - [ ] **T024** getAmountOut 在输入极大时也不会回退，只会趋近 reserveOut。
 - [ ] **T025** getAmountIn 拒绝 amountOut = 0。
 - [ ] **T026** getAmountIn 拒绝 reserveIn = 0。
+- [ ] **T027** getAmountIn 拒绝 reserveOut = 0。
