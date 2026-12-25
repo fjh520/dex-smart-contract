@@ -9,3 +9,4 @@
 - [ ] **T005** 成功部署后 tokenB 指向正确地址。
 - [ ] **T006** 新部署实例的 reserveA 与 reserveB 都为 0。
 - [ ] **T007** LP 代币名称为 "DEX LP Token"，符号为 "DEX-LP"。
+- [ ] **T008** LPToken.dex 等于新部署的 DEX 地址。
