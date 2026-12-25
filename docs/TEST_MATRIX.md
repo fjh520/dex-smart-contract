@@ -45,3 +45,4 @@
 - [ ] **T041** addLiquidity 拒绝 amountADesired = 0 或 amountBDesired = 0。
 - [ ] **T042** 初始加流动性时 liquidity = sqrt(amountA*amountB) - MINIMUM_LIQUIDITY。
 - [ ] **T043** 初始加流动性时向 address(0) 铸造 1000 枚锁定 LP。
+- [ ] **T044** 初始流动性过小（sqrt <= 1000）时回退 "DEX: insufficient initial liquidity"。
