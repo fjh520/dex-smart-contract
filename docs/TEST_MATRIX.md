@@ -23,3 +23,4 @@
 - [ ] **T019** 输入 1000、储备 1e18/1e18 时 getAmountOut 与恒定乘积公式一致。
 - [ ] **T020** getAmountOut 对同一池更大的 amountIn 不减少输出。
 - [ ] **T021** getAmountOut 的输出恒小于 reserveOut。
+- [ ] **T022** getAmountOut 是 pure 函数，不修改状态。
