@@ -36,3 +36,4 @@
 - [ ] **T032** getAmountIn 的返回值随 amountOut 增大而增大。
 - [ ] **T033** quoteB 在 amountA = 0 时回退。
 - [ ] **T034** quoteA 在 amountB = 0 时回退。
+- [ ] **T035** 无流动性时 quoteA 与 quoteB 回退。
