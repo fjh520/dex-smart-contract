@@ -29,3 +29,4 @@
 - [ ] **T025** getAmountIn 拒绝 amountOut = 0。
 - [ ] **T026** getAmountIn 拒绝 reserveIn = 0。
 - [ ] **T027** getAmountIn 拒绝 reserveOut = 0。
+- [ ] **T028** getAmountIn 在 amountOut == reserveOut 时回退。
