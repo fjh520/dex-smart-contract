@@ -65,3 +65,4 @@
 - [ ] **T061** removeLiquidity 在 amountA < amountAMin 时回退。
 - [ ] **T062** removeLiquidity 在 amountB < amountBMin 时回退。
 - [ ] **T063** removeLiquidity 销毁 msg.sender 的 LP 余额。
+- [ ] **T064** removeLiquidity 将储备更新为削减后的数值。
