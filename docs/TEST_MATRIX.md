@@ -18,3 +18,4 @@
 - [ ] **T014** 只有 owner 可以调用 emergencyWithdraw。
 - [ ] **T015** getAmountOut 拒绝 amountIn = 0。
 - [ ] **T016** getAmountOut 拒绝 reserveIn = 0。
+- [ ] **T017** getAmountOut 拒绝 reserveOut = 0。
