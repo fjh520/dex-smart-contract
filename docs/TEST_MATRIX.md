@@ -71,3 +71,4 @@
 - [ ] **T067** removeLiquidity 后接收地址收到两种 token。
 - [ ] **T068** removeLiquidity 的取整向下，不会支付超过比例的数量。
 - [ ] **T069** removeLiquidity 不能销毁锁定在零地址的最小流动性。
+- [ ] **T070** swapAForB 拒绝 to = address(0)。
