@@ -77,3 +77,4 @@
 - [ ] **T073** swapBForA 拒绝 amountIn = 0。
 - [ ] **T074** swapAForB 在 amountOut < amountOutMin 时回退。
 - [ ] **T075** swapBForA 在 amountOut < amountOutMin 时回退。
+- [ ] **T076** swapAForB 按 getAmountOut 的结果转出 tokenB。
