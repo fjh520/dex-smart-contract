@@ -12,3 +12,4 @@
 - [ ] **T008** LPToken.dex 等于新部署的 DEX 地址。
 - [ ] **T009** DEX 的 owner 为部署者。
 - [ ] **T010** FEE_NUMERATOR 等于 3，FEE_DENOMINATOR 等于 1000。
+- [ ] **T011** MINIMUM_LIQUIDITY 等于 1000。
