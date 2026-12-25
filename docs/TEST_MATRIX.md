@@ -52,3 +52,4 @@
 - [ ] **T048** 后续加流动性按当前储备比例计算 amountB（amountADesired 受限分支）。
 - [ ] **T049** 后续加流动性当 amountBOptimal 超过 desired 时改用 quoteA 的 B 分支。
 - [ ] **T050** 后续加流动性未达到 amountAMin 时回退。
+- [ ] **T051** 后续加流动性未达到 amountBMin 时回退。
