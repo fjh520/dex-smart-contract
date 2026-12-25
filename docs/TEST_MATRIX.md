@@ -53,3 +53,4 @@
 - [ ] **T049** 后续加流动性当 amountBOptimal 超过 desired 时改用 quoteA 的 B 分支。
 - [ ] **T050** 后续加流动性未达到 amountAMin 时回退。
 - [ ] **T051** 后续加流动性未达到 amountBMin 时回退。
+- [ ] **T052** 后续加流动性铸造的 LP 数为 min(liquidityA, liquidityB)。
