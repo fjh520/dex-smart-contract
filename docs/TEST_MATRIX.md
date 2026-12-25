@@ -34,3 +34,4 @@
 - [ ] **T030** getAmountIn 的返回值向上取整（含 +1）。
 - [ ] **T031** 对同一输出，getAmountIn 给出的输入再 swap 后至少能拿到该输出。
 - [ ] **T032** getAmountIn 的返回值随 amountOut 增大而增大。
+- [ ] **T033** quoteB 在 amountA = 0 时回退。
