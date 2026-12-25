@@ -62,3 +62,4 @@
 - [ ] **T058** removeLiquidity 拒绝 to = address(0)。
 - [ ] **T059** removeLiquidity 拒绝 liquidity = 0。
 - [ ] **T060** removeLiquidity 按 liquidity/totalSupply 的比例返回两种代币。
+- [ ] **T061** removeLiquidity 在 amountA < amountAMin 时回退。
