@@ -22,3 +22,4 @@
 - [ ] **T018** 1:1 储备、amountIn=1 时输出为 0（扣除手续费后向下取整）。
 - [ ] **T019** 输入 1000、储备 1e18/1e18 时 getAmountOut 与恒定乘积公式一致。
 - [ ] **T020** getAmountOut 对同一池更大的 amountIn 不减少输出。
+- [ ] **T021** getAmountOut 的输出恒小于 reserveOut。
