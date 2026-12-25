@@ -26,3 +26,4 @@
 - [ ] **T022** getAmountOut 是 pure 函数，不修改状态。
 - [ ] **T023** 1:1 储备池、amountIn=1000 时手续费让输出略少于不含费公式。
 - [ ] **T024** getAmountOut 在输入极大时也不会回退，只会趋近 reserveOut。
+- [ ] **T025** getAmountIn 拒绝 amountOut = 0。
