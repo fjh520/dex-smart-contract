@@ -74,3 +74,4 @@
 - [ ] **T070** swapAForB 拒绝 to = address(0)。
 - [ ] **T071** swapBForA 拒绝 to = address(0)。
 - [ ] **T072** swapAForB 拒绝 amountIn = 0。
+- [ ] **T073** swapBForA 拒绝 amountIn = 0。
