@@ -100,3 +100,4 @@
 - [ ] **T096** emergencyWithdraw 仅 owner 可提取参数 token 的全部余额。
 - [ ] **T097** emergencyWithdraw 将余额转到指定 to 地址。
 - [ ] **T098** emergencyWithdraw 不影响其他 token 的余额。
+- [ ] **T099** 连续多次 add/swap/remove 后储备与 LP 总量符合不变量。
