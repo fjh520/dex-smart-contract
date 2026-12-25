@@ -3,3 +3,4 @@
 > DEX.sol 的测试矩阵草案，按函数与边界条件组织，供 Hardhat / Foundry 测试实现参考。
 
 - [ ] **T001** 构造函数在 tokenA 为零地址时回退并返回 "DEX: zero address"。
+- [ ] **T002** 构造函数在 tokenB 为零地址时回退并返回 "DEX: zero address"。
