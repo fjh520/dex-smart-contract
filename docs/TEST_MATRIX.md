@@ -88,3 +88,4 @@
 - [ ] **T084** swapAForExactB 在 amountIn > amountInMax 时回退。
 - [ ] **T085** swapBForExactA 按 getAmountIn 计算 amountIn 并受 amountInMax 限制。
 - [ ] **T086** swapBForExactA 在 amountIn > amountInMax 时回退。
+- [ ] **T087** swapAForExactB 在 amountOut = 0 时回退。
