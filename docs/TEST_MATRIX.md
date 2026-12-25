@@ -37,3 +37,4 @@
 - [ ] **T033** quoteB 在 amountA = 0 时回退。
 - [ ] **T034** quoteA 在 amountB = 0 时回退。
 - [ ] **T035** 无流动性时 quoteA 与 quoteB 回退。
+- [ ] **T036** quoteB(amountA) 等于 amountA * reserveB / reserveA 向下取整。
