@@ -73,3 +73,4 @@
 - [ ] **T069** removeLiquidity 不能销毁锁定在零地址的最小流动性。
 - [ ] **T070** swapAForB 拒绝 to = address(0)。
 - [ ] **T071** swapBForA 拒绝 to = address(0)。
+- [ ] **T072** swapAForB 拒绝 amountIn = 0。
