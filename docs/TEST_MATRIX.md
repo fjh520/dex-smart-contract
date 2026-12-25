@@ -85,3 +85,4 @@
 - [ ] **T081** swapBForA 发出 Swap(trader, tokenB, amountIn, tokenA, amountOut)。
 - [ ] **T082** 两个方向的 swap 后 k 乘积都不减少（手续费使 k 略增）。
 - [ ] **T083** swapAForExactB 按 getAmountIn 计算 amountIn 并受 amountInMax 限制。
+- [ ] **T084** swapAForExactB 在 amountIn > amountInMax 时回退。
